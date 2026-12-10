@@ -53,9 +53,12 @@
 
 ---
 
-### GitHub Stats:
+### GitHub Stats & Trophies:
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=iremozdemi&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iremozdemi&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=iremozdemi&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-profile-trophy.vercel.app/?username=iremozdemi&theme=flat&no-frame=true&column=6" alt="GitHub Trophies" />
 </p>
