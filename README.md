@@ -59,6 +59,4 @@
   <img src="https://streak-stats.demolab.com?user=iremozdemi&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
 
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=iremozdemi&theme=flat&no-frame=true&column=6" alt="GitHub Trophies" />
-</p>
+
