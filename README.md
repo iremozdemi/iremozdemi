@@ -6,7 +6,7 @@
 
 <br>
 
-* 🔭 **Currently working as:** Process Mining Consultant at **NTT DATA Business Solutions** (SAP Signavio, Celonis, Mindzie)
+* 🔭 **Currently working as:** Process Mining Consultant at **Lider Kozmetik** (SAP Signavio, Celonis, Mindzie)
 * 🧠 **M.Sc. Thesis Research:** Multimodal LLM-Based Multi-Agent Optimization System for TSP using **Google Gemini & Python**
 * 🚀 **Key Highlight:** Architected an AI-based early payment forecasting solution for SAP Accounts Receivable, published on the **Celonis Marketplace**
 * 💻 **Side Projects:** Building practical web calculators & analytical apps (*Net-to-Gross Salary Calculator*, *Leave Calendar Calculator*)
