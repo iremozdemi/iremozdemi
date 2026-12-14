@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+%C4%B0rem+%C3%96zdemir; Process+Mining+Consultant+%26+Data+Analyst; M.Sc.+Researcher+in+Multimodal+LLM+Agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+%C4%B0rem+%C3%96zdemir;Process+Mining+Consultant+%26+Data+Analyst;M.Sc.+Researcher+in+Multimodal+LLM+Agents" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">Industrial Engineer turning complex process data, predictive ML models, and Multimodal LLM agents into scalable business solutions.</h3>
